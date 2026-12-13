@@ -1,0 +1,1 @@
+var e={laranja:`#c2410c`,vermelho:`#c92a2a`,rosa:`#c2255c`,roxo:`#7048e8`,anil:`#4263eb`,azul:`#1971c2`,ciano:`#0c8599`,verde:`#2b8a3e`,oliva:`#5c7a1f`,ambar:`#b07614`,marrom:`#8d5a3b`,grafite:`#5c636a`};function t(e){return e.replaceAll(`_`,`-`)}function n(t){return`--habito: ${e[t]}`}export{n,t as r,e as t};
